@@ -1,0 +1,12 @@
+{
+  "name": "Alma Miga",
+  "short_name": "Alma Miga",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF7EE",
+  "theme_color": "#F07E14",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
